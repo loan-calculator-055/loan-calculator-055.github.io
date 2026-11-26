@@ -1,1 +1,234 @@
-loan-calculator-055
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Business Loan EMI Calculator helps estimate monthly loan payments, total interest, repayment amounts, and savings or deposit returns.">
+  <title>Business Loan EMI Calculator</title>
+  <style>
+    :root {
+      --primary: #087f6b;
+      --primary-dark: #075e50;
+      --light: #dff5ee;
+      --text: #17352f;
+      --muted: #62756f;
+      --bg: #f5faf8;
+      --border: #dce9e4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), #11977d);
+      color: white;
+      padding: 60px 20px;
+    }
+    .container {
+      max-width: 1050px;
+      margin: auto;
+      padding: 0 22px;
+    }
+    .hero { max-width: 800px; }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: clamp(34px, 6vw, 54px);
+      line-height: 1.15;
+      margin: 14px 0;
+    }
+    header p {
+      font-size: 18px;
+      color: #e5f5ef;
+      max-width: 720px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      border: 1px solid #ffffff75;
+      padding: 9px 15px;
+      border-radius: 24px;
+      font-size: 14px;
+    }
+    main { padding: 45px 0 65px; }
+    h2 {
+      font-size: 26px;
+      margin: 35px 0 12px;
+    }
+    .intro { color: var(--muted); max-width: 850px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin: 25px 0;
+    }
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 23px;
+      box-shadow: 0 5px 20px #17352f08;
+    }
+    .card h3 { margin: 0 0 10px; font-size: 19px; }
+    .card p, main p, main li { color: var(--muted); }
+    ul { padding-left: 22px; }
+    li { margin: 8px 0; }
+    .notice {
+      background: #fff8e8;
+      border: 1px solid #f0dfb5;
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 28px;
+    }
+    .notice p { margin-bottom: 0; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0 35px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer a { color: var(--primary); }
+    @media(max-width: 600px) {
+      header { padding: 42px 0; }
+      .container { padding: 0 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container hero">
+    <div class="eyebrow">Simple Financial Calculations</div>
+    <h1>Business Loan EMI Calculator</h1>
+    <p>
+      Estimate loan installments, understand repayment costs,
+      and compare different borrowing scenarios with a practical
+      set of financial calculators.
+    </p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h2>Understand Your Potential Repayments</h2>
+  <p class="intro">
+    Business Loan EMI Calculator is a practical financial calculation
+    tool designed to help users estimate monthly installments and
+    understand the overall cost of different loan options. Enter
+    the loan amount, annual interest rate, and repayment period to
+    view estimated monthly payments, total interest, and total
+    repayment amounts.
+  </p>
+
+  <div class="grid">
+    <section class="card">
+      <h3>Business Loan Calculator</h3>
+      <p>
+        Estimate monthly EMI, total interest, and total repayment
+        for business loans using the values you provide.
+      </p>
+    </section>
+
+    <section class="card">
+      <h3>Mortgage &amp; Home Loan</h3>
+      <p>
+        Explore estimated repayment amounts for mortgages and
+        home loans. Compare different interest rates and loan terms.
+      </p>
+    </section>
+
+    <section class="card">
+      <h3>Auto &amp; Car Loan</h3>
+      <p>
+        Calculate estimated installments and repayment costs
+        for vehicle financing scenarios.
+      </p>
+    </section>
+
+    <section class="card">
+      <h3>Personal Loan</h3>
+      <p>
+        Review estimated monthly payments for personal borrowing
+        scenarios based on your input values.
+      </p>
+    </section>
+
+    <section class="card">
+      <h3>Savings &amp; Deposit Calculator</h3>
+      <p>
+        Estimate potential returns for Fixed Deposit (FD) and
+        Recurring Deposit (RD) scenarios.
+      </p>
+    </section>
+
+    <section class="card">
+      <h3>Compare Loan Scenarios</h3>
+      <p>
+        Adjust loan amounts, interest rates, and repayment periods
+        to compare different possible repayment outcomes.
+      </p>
+    </section>
+  </div>
+
+  <h2>Simple and Practical Financial Planning</h2>
+  <p>
+    The calculator helps organize financial estimates in one place.
+    Users can explore different scenarios by changing their inputs
+    and reviewing the resulting calculations.
+  </p>
+
+  <ul>
+    <li>Enter a loan or deposit amount.</li>
+    <li>Provide the applicable annual interest rate.</li>
+    <li>Select or enter the repayment or deposit period.</li>
+    <li>Review estimated monthly installments and repayment totals.</li>
+    <li>Compare different amounts, interest rates, and terms.</li>
+  </ul>
+
+  <div class="notice">
+    <strong>Important Financial Disclaimer</strong>
+    <p>
+      This application is intended for calculation and informational
+      purposes only. It does not provide loans, lending services,
+      credit products, financial products, or financial advice.
+      All results are estimates based on the information entered
+      by users and may differ from actual calculations, offers,
+      fees, or repayment schedules provided by banks and lenders.
+      Please consult the relevant financial institution or a
+      qualified financial professional before making financial
+      decisions.
+    </p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Business Loan EMI Calculator. All rights reserved.<br>
+    Contact:
+    <a href="mailto:glamsie1984@googlemail.com">
+      glamsie1984@googlemail.com
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
